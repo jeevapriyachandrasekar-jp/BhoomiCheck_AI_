@@ -1,0 +1,5 @@
+{
+  "name": "BhoomiCheck AI",
+  "description": "Survey-number-driven predictive legal intelligence framework for land dispute verification and risk analytics in India.",
+  "requestFramePermissions": ["microphone"]
+}
